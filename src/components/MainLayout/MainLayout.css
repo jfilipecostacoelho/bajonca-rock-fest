@@ -1,0 +1,38 @@
+
+.main-layout {
+  width: 100%;
+  min-height: calc(100vh - 230px);
+  display: grid;
+  grid-template-columns: 60% 40%;
+  background: #00020E;
+}
+
+/* LADO ESQUERDO */
+.left-container {
+  min-width: 0;
+  padding: 40px;
+  background: #00020E;
+}
+
+/* LADO DIREITO */
+.right-container {
+  min-width: 0;
+  padding: 40px;
+  background: #00020E;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-container,
+  .right-container {
+    padding: 25px 20px;
+  }
+
+  .right-container {
+    border-left: none;
+  }
+}
