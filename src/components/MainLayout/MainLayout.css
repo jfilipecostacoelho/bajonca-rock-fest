@@ -22,17 +22,45 @@
 }
 
 /* RESPONSIVE */
+.main-layout {
+  width: 100%;
+  min-height: calc(100vh - 230px);
+  display: grid;
+  grid-template-columns: 60% 40%;
+  background: #00020E;
+}
+
+/* LADO ESQUERDO */
+.left-container {
+  min-width: 0;
+  padding: 40px;
+  background: #00020E;
+}
+
+/* LADO DIREITO */
+.right-container {
+  min-width: 0;
+  padding: 40px;
+  background: #00020E;
+}
+
+/* RESPONSIVE */
 @media (max-width: 768px) {
   .main-layout {
     grid-template-columns: 1fr;
+    grid-template-areas:
+      "right"
+      "left";
   }
 
-  .left-container,
-  .right-container {
+  .left-container {
+    grid-area: left;
     padding: 25px 20px;
   }
 
   .right-container {
+    grid-area: right;
+    padding: 25px 20px;
     border-left: none;
   }
 }

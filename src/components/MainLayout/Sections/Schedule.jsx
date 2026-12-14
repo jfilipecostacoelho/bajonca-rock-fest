@@ -1,10 +1,13 @@
+import { useLanguage } from "../../../context/LanguageContext";
 
 function Schedule() {
+
+const { t } = useLanguage();
 
 
   return (
     <>
-     <div>Schedule</div>
+     <div>{t("soon")}</div>
     </>
   )
 }

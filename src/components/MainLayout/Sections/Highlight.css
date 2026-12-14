@@ -1,13 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&display=swap');
 
+.highlight-container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 .highlight-image{
   width: 100%;
   height:auto;
   display:block;
-}
-
-.highlight-info{
-  padding: 20px;
 }
 
 .highlight-title{
@@ -17,4 +21,68 @@
   color:  #6A8F7E;
   text-align: center;
   text-transform: uppercase;
+}
+
+.highlight-info{
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.highlight-headliner{
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color:  #e4e4e4;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.highlight-sub-headliner {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #e4e4e4;
+  text-align: center;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.highlight-bands-mid {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #e4e4e4;
+  text-align: center;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.highlight-bands-bottom {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #e4e4e4;
+  text-align: center;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.dot {
+  color: #16d4bf;
+  font-size: 25px;
 }

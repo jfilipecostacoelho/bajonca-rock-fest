@@ -1,0 +1,16 @@
+.home-title{
+    font-size: 1.4rem;
+    font-weight: 900;
+    color:aliceblue;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-title-sub{
+    padding-top: 25px;
+    padding-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1rem;
+}

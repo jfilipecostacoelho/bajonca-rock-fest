@@ -4,12 +4,17 @@ import './App.css'
 import MainLayout from './components/MainLayout/MainLayout.jsx'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [activeSection, setActiveSection] = useState("home");
+
 
   return (
     <>
-      <Menu />
-      <MainLayout />
+      <Menu 
+        activeSection={activeSection}
+        onNavigate={setActiveSection}/>
+      <MainLayout 
+        activeSection={activeSection}
+      />
     </>
   )
 }

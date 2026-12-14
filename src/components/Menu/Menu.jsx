@@ -3,7 +3,7 @@ import  { useState } from "react";
 import { useLanguage } from "../../context/LanguageContext";
 import "./Menu.css";
 
-const Menu = () => {
+const Menu = ({ activeSection, onNavigate }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
 
@@ -23,15 +23,56 @@ const Menu = () => {
       <div className="menu-content">
 
         <nav className="menu-top">
-            <a href="#home">{t("home")}</a>
+            <a
+              href="#home"
+              className={activeSection === "home" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("home");
+              }}
+            >
+              {t("home")}
+            </a>
             <span>·</span>
-            <a href="#location">{t("location")}</a>
+            <a 
+              href="#location" 
+              className={activeSection === "location" ? "active" : ""}
+               onClick={(e) => {
+                e.preventDefault();
+                onNavigate("location");
+              }}
+            >
+              {t("location")}</a>
             <span>·</span>
-            <a href="#partners">{t("partners")}</a>
+            <a 
+              href="#partners" 
+              className={activeSection === "partners" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("partners");
+              }}
+            >
+              {t("partners")}</a>
             <span>·</span>
-            <a href="#history">{t("history")}</a>
+            <a 
+              href="#history" 
+              className={activeSection === "history" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("history");
+              }}
+            >
+              {t("history")}</a>
             <span>·</span>
-            <a href="#about">{t("about")}</a>
+            <a 
+              href="#about" 
+              className={activeSection === "about" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("about");
+              }}
+            >
+          {t("about")}</a>
         </nav>
 
         <nav className="menu-bottom">
@@ -39,16 +80,61 @@ const Menu = () => {
             <span className="menu-year">2027</span>
             <span className="menu-divider"></span>
 
-            <div className="menu-bottom-links"> 
-                <a href="#info">{t("info")}</a>
+            <div className="menu-bottom-links">
+                <a 
+                  href="#info" 
+                  className={activeSection === "info" ? "active" : ""}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate("info");
+                  }}
+                >
+                {t("info")}
+                </a> 
                 <span className="menu-dot">·</span>
-                <a href="#lineup">{t("lineup")}</a>
+                <a 
+                  href="#lineup"
+                  className={activeSection === "lineup" ? "active" : ""}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate("lineup");
+                  }}
+                >
+                  {t("lineup")}
+                </a>
                 <span className="menu-dot">·</span>
-                <a href="#schedule">{t("schedule")}</a>
+                <a 
+                  href="#schedule"
+                  className={activeSection === "schedule" ? "active" : ""}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate("schedule");
+                  }}
+                >
+                  {t("schedule")}
+                </a>
                 <span className="menu-dot">·</span>
-                <a href="#art-market">{t("artMarket")}</a>
+                <a 
+                  href="#art-market"
+                  className={activeSection === "art-market" ? "active" : ""}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate("art-market");
+                  }}
+                >
+                  {t("artMarket")}
+                </a>
                 <span className="menu-dot">·</span>
-                <a href="#stands">{t("stands")}</a>
+                <a 
+                  href="#stands"
+                  className={activeSection === "stands" ? "active" : ""}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate("stands");
+                  }}
+                >
+                  {t("stands")}
+                </a>
             </div>
           </div>
         </nav>
@@ -129,23 +215,109 @@ const Menu = () => {
 
             <span className="mobile-year">2027</span>
 
-           <a href="#info">{t("info")}</a>
-            <span className="menu-dot">·</span>
-            <a href="#lineup">{t("lineup")}</a>
-            <span className="menu-dot">·</span>
-            <a href="#schedule">{t("schedule")}</a>
-            <span className="menu-dot">·</span>
-            <a href="#art-market">{t("artMarket")}</a>
-            <span className="menu-dot">·</span>
-            <a href="#stands">{t("stands")}</a>
+           <a 
+              href="#info" 
+              className={activeSection === "info" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("info");
+                closeMenu();
+              }}
+            >
+              {t("info")}
+            </a>
+            <a href="#lineup" 
+              className={activeSection === "lineup" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("lineup");
+                closeMenu();
+              }}
+            >
+              {t("lineup")}
+            </a>
+            <a href="#schedule" 
+              className={activeSection === "schedule" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("schedule");
+                closeMenu();
+              }}
+            >
+              {t("schedule")}
+            </a>
+            <a href="#art-market" 
+              className={activeSection === "art-market" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("art-market");
+                closeMenu();
+              }}
+            >
+              {t("artMarket")}
+            </a>
+            <a href="#stands" 
+              className={activeSection === "stands" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("stands");
+                closeMenu();
+              }}
+            >
+              {t("stands")}
+            </a>
 
             <div className="mobile-nav-divider"></div>
-
-            <a href="#home" onClick={closeMenu}>HOME</a>
-            <a href="#location" onClick={closeMenu}>LOCATION</a>
-            <a href="#partners" onClick={closeMenu}>PARTNERS</a>
-            <a href="#history" onClick={closeMenu}>HISTORY</a>
-            <a href="#about" onClick={closeMenu}>ABOUT</a>
+            <a href="#home"
+              className={activeSection === "home" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("home");
+                closeMenu();
+              }}
+            >
+              {t("home")}
+            </a>
+            <a href="#location"
+              className={activeSection === "location" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("location");
+                closeMenu();
+              }}
+            >
+              {t("location")}
+            </a>
+            <a href="#partners"
+              className={activeSection === "partners" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("partners");
+                closeMenu();
+              }}
+            >
+              {t("partners")}
+            </a>
+            <a href="#history"
+              className={activeSection === "history" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("history");
+                closeMenu();
+              }}
+            >
+              {t("history")}
+            </a>
+            <a href="#about"
+              className={activeSection === "about" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("about");
+                closeMenu();
+              }}
+            >
+              {t("about")}
+              </a>
              <a
               href="https://bajonca-acr.sumupstore.com/"
               className="mobile-store"

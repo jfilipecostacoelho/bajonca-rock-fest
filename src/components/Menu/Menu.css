@@ -61,9 +61,52 @@
   transition: color 0.2s ease;
 }
 
+.menu-bottom-links{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+}
+
+.menu-submenu a {
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(14px, 1.5vw, 28px);
+  font-weight: 900;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+/* EFEITO DE HOVER - DESKTOP */
+
+.menu-top a,
+.menu-bottom-links a {
+  position: relative;
+  display: inline-block;
+  color: #dce1e9;
+  text-decoration: none;
+  background: linear-gradient(
+    to right,
+    #16d4bf 50%,
+    #dce1e9 50%
+  );
+  background-size: 200% 100%;
+  background-position: right bottom;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: background-position 1s ease;
+}
+
 .menu-top a:hover,
-.menu-bottom a:hover {
-  color: #16d4bf;
+.menu-bottom-links a:hover {
+  background-position: left bottom;
+}
+
+.menu-top a.active,
+.menu-bottom-links a.active {
+  background-position: 0 0;
 }
 
 .menu-top span {
@@ -91,22 +134,6 @@
   width: 100%;
 }
 
-.menu-bottom-links{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  width: 100%;
-}
-
-.menu-submenu a {
-  color: #fff;
-  text-decoration: none;
-  font-size: clamp(14px, 1.5vw, 28px);
-  font-weight: 900;
-  white-space: nowrap;
-  transition: color 0.2s ease;
-}
 
 .menu-year {
   background: #20bda8;
@@ -196,11 +223,45 @@
   opacity: 1;
 }
 
+
 /* ESCONDER MOBILE NO DESKTOP */
 
 .mobile-header,
 .mobile-menu {
   display: none;
+}
+
+@media (max-width: 1200px) and (min-width: 901px) {
+  .menu {
+    gap: 15px;
+  }
+
+  .menu-logo img {
+    width: 110px;
+  }
+
+  .menu-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .menu-top,
+  .menu-bottom-links {
+    gap: 7px;
+  }
+
+  .menu-right {
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .menu-languages {
+    gap: 5px;
+  }
+
+  .menu-tickets {
+    white-space: nowrap;
+  }
 }
 
 /* TABLET */
@@ -453,6 +514,9 @@
   }
 }
 
+.mobile-logo {
+  display: none;
+}
 /* REDUZIR MOVIMENTO */
 
 @media (prefers-reduced-motion: reduce) {

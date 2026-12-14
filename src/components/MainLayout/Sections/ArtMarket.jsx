@@ -1,10 +1,13 @@
+import { useLanguage } from "../../../context/LanguageContext";
 
 function ArtMarket() {
+
+const { t } = useLanguage();
 
 
   return (
     <>
-     <div>Art Market</div>
+     <div>{t("soon")}</div>
     </>
   )
 }

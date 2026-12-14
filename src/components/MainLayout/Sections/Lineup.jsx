@@ -1,12 +1,15 @@
+import { useLanguage } from "../../../context/LanguageContext";
 
-function LineUp() {
+function Lineup() {
+
+const { t } = useLanguage();
 
 
   return (
     <>
-     <div>Lineup</div>
+     <div>{t("soon")}</div>
     </>
   )
 }
 
-export default LineUp
+export default Lineup
