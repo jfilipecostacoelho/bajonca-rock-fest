@@ -1,0 +1,119 @@
+
+.about-section {
+  width: 100%;
+  color: #fff;
+}
+
+.about-header {
+  margin-bottom: 35px;
+}
+
+.about-header h1 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #16d4bf;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.about-line {
+  width: 75px;
+  height: 4px;
+  background: #16d4bf;
+}
+
+.about-content {
+  margin-bottom: 45px;
+}
+
+.about-content p {
+  color: #c5cbd2;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.about-invitation {
+  padding: 25px;
+  margin-bottom: 45px;
+  background: #080e18;
+  border-left: 4px solid #16d4bf;
+  border-radius: 0 10px 10px 0;
+}
+
+.about-invitation h2 {
+  color: #16d4bf;
+  font-size: 25px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.about-invitation p {
+  color: #c5cbd2;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.about-contacts h2 {
+  color: #16d4bf;
+  font-size: 25px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.about-contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: #080e18;
+  border: 1px solid #172b35;
+  border-radius: 10px;
+  transition: border-color .3s ease,
+              transform .3s ease;
+}
+
+.about-contact-card:hover {
+  border-color: #16d4bf;
+  transform: translateX(4px);
+}
+
+.contact-label {
+  color: #9ba8b5;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-contact-card a {
+  color: #16d4bf;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.about-contact-card a:hover {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .about-header h1 {
+    font-size: 29px;
+  }
+
+  .about-content p {
+    text-align: left;
+    font-size: 15px;
+  }
+
+  .about-invitation {
+    padding: 20px;
+  }
+
+  .about-contact-card {
+    padding: 17px;
+  }
+}

@@ -45,16 +45,6 @@ const Menu = ({ activeSection, onNavigate }) => {
               {t("location")}</a>
             <span>·</span>
             <a 
-              href="#partners" 
-              className={activeSection === "partners" ? "active" : ""}
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate("partners");
-              }}
-            >
-              {t("partners")}</a>
-            <span>·</span>
-            <a 
               href="#history" 
               className={activeSection === "history" ? "active" : ""}
               onClick={(e) => {
@@ -63,6 +53,16 @@ const Menu = ({ activeSection, onNavigate }) => {
               }}
             >
               {t("history")}</a>
+            <span>·</span>
+            <a 
+              href="#partners" 
+              className={activeSection === "partners" ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate("partners");
+              }}
+            >
+              {t("partners")}</a>
             <span>·</span>
             <a 
               href="#about" 

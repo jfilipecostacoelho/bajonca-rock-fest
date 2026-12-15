@@ -1,4 +1,5 @@
 import "./MainLayout.css";
+import { useEffect, useState } from "react";
 
 // Componentes do lado esquerdo
 import Home from "./Sections/Home";
@@ -27,9 +28,23 @@ function MainLayout({ activeSection }) {
     stands: <Stands />
   };
 
+const [visibleSection, setVisibleSection] = useState(activeSection);
+const [animate, setAnimate] = useState(true);
+
+useEffect(() => {
+  setAnimate(false);
+
+  const timeout = setTimeout(() => {
+    setVisibleSection(activeSection);
+    setAnimate(true);
+  }, 150);
+
+  return () => clearTimeout(timeout);
+}, [activeSection]);
+
   return (
     <main className="main-layout">
-      <section className="left-container">
+      <section className={`left-container ${animate ? "section-enter" : "section-exit"}`}>
         {sections[activeSection]}
       </section>
 

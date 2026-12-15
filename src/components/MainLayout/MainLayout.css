@@ -44,6 +44,20 @@
   background: #00020E;
 }
 
+.left-container {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.section-exit {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.section-enter {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* RESPONSIVE */
 @media (max-width: 768px) {
   .main-layout {
