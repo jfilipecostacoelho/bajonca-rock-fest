@@ -52,5 +52,38 @@
   "about-join-text": "Forma parte de esta comunidad y ayúdanos a celebrar la música, el arte y la cultura alternativa.",
   "about-contacts-title": "CONTACTA CON NOSOTROS",
   "institutional-email": "Correo institucional",
-  "booking-email": "Correo de booking"
+  "booking-email": "Correo de booking",
+  "partners-intro": "Bajonca Rock Fest cuenta con el apoyo de entidades, marcas y colaboradores que ayudan a hacer posible este evento.",
+  "partners-list": [
+    {
+      "name": "Câmara Municipal de São Pedro do Sul",
+      "type": "Colaborador Logístico y Financiero",
+      "link": "www.cm-spsul.pt"
+    },
+    {
+      "name": "Junta de Freguesia de Valadares",
+      "type": "Colaborador Logístico y Financiero",
+      "link": "freguesiavaladares.pt"
+    },
+    {
+      "name": "Fora de Rebanho - Associação Cultural",
+      "type": "Colaborador",
+      "link": "www.facebook.com/foraderebanho"
+    },
+    {
+      "name": "Selvajaria Records",
+      "type": "Colaborador",
+      "link": "selvajariarecords.com"
+    },
+    {
+      "name": "mikzzart",
+      "type": "Diseño gráfico de Bajonca Rock Fest 2027",
+      "link": "www.instagram.com/mikzzart"
+    },
+    {
+      "name": "Ampliforge Digital",
+      "type": "Desarrollo web",
+      "link": "www.ampliforgedigital.com"
+    }
+  ]
 }

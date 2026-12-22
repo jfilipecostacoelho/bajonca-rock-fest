@@ -52,5 +52,38 @@
   "about-join-text": "Become part of this community and help us celebrate music, art and alternative culture.",
   "about-contacts-title": "GET IN TOUCH",
   "institutional-email": "Institutional email",
-  "booking-email": "Booking email"
+  "booking-email": "Booking email",
+  "partners-intro": "Bajonca Rock Fest is supported by organizations, brands and partners who help make this event possible.",
+  "partners-list": [
+    {
+      "name": "Câmara Municipal de São Pedro do Sul",
+      "type": "Logistical and Financial Partner",
+      "link": "www.cm-spsul.pt"
+    },
+    {
+      "name": "Junta de Freguesia de Valadares",
+      "type": "Logistical and Financial Partner",
+      "link": "freguesiavaladares.pt"
+    },
+    {
+      "name": "Fora de Rebanho - Associação Cultural",
+      "type": "Partner",
+      "link": "www.facebook.com/foraderebanho"
+    },
+    {
+      "name": "Selvajaria Records",
+      "type": "Partner",
+      "link": "selvajariarecords.com"
+    },
+    {
+      "name": "mikzzart",
+      "type": "Bajonca Rock Fest 2027 Artwork",
+      "link": "www.instagram.com/mikzzart"
+    },
+    {
+      "name": "Ampliforge Digital",
+      "type": "Webmaster",
+      "link": "www.ampliforgedigital.com"
+    }
+  ]
 }
