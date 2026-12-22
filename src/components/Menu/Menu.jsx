@@ -164,7 +164,7 @@ const Menu = ({ activeSection, onNavigate }) => {
             </button>
         </div>
 
-        <a href="https://bajonca-acr.sumupstore.com/" className="menu-tickets" target="_blank" rel="noopener noreferrer">
+        <a href="https://bajonca-acr.sumupstore.com/" className="menu-tickets disabled" target="_blank" rel="noopener noreferrer">
          {t("store")}
         </a>
       </div>
@@ -320,7 +320,7 @@ const Menu = ({ activeSection, onNavigate }) => {
               </a>
              <a
               href="https://bajonca-acr.sumupstore.com/"
-              className="mobile-store"
+              className="mobile-store disabled"
               target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}

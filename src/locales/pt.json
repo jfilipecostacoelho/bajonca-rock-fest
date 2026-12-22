@@ -86,7 +86,10 @@
         "link": "www.ampliforgedigital.com"
     }
     ],
-    "lineup-title": "LINEUP",
+    "back-to-front": "Voltar à frente",
+    "band-details": "Detalhes",
+    "more-details": "Saber mais",
+    "back": "Voltar",
     "bands-list": [
     {
         "id": "rosy-finch",

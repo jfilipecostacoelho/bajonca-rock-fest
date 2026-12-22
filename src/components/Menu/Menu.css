@@ -264,6 +264,13 @@
   }
 }
 
+.menu-tickets.disabled,
+.mobile-store.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
 /* TABLET */
 
 @media (max-width: 1100px) and (min-width: 769px) {

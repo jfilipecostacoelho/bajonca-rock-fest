@@ -5,6 +5,7 @@ import { useLanguage } from "../../../context/LanguageContext";
 
 function BandCard({ band }) {
   const [flipped, setFlipped] = useState(false);
+  const { t } = useLanguage();
 
   const handleFlip = () => {
     setFlipped((current) => !current);
@@ -16,7 +17,7 @@ function BandCard({ band }) {
       onClick={handleFlip}
       role="button"
       tabIndex={0}
-      aria-label={`${band.name} - ${flipped ? "Voltar à frente" : "Ver detalhes"}`}
+      aria-label={`${band.name} - ${flipped ? t("band-to-front") : t("band-details")}`}
       aria-pressed={flipped}
       onKeyDown={(e) => {
         if (e.key === "Enter" || e.key === " ") {
@@ -50,7 +51,7 @@ function BandCard({ band }) {
             </span>
 
             <span className="band-flip-hint">
-              + SABER MAIS
+              + {t("more-details")}
             </span>
           </div>
         </div>
@@ -79,7 +80,7 @@ function BandCard({ band }) {
           </div>
 
           <span className="band-flip-hint">
-            ↶ VOLTAR
+            ↶ {t("back")}
           </span>
         </div>
 
@@ -94,8 +95,6 @@ function Lineup() {
 
   return (
     <section className="lineup-section">
-
-      <h1>{t("lineup-title")}</h1>
 
       <div className="bands-grid">
         {bands.map((band) => (

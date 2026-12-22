@@ -85,5 +85,59 @@
       "type": "Webmaster",
       "link": "www.ampliforgedigital.com"
     }
+  ],
+  "back-to-front": "Back to front",
+  "band-details": "Details",
+  "more-details": "More info",
+  "back": "Back",
+  "bands-list": [
+    {
+      "id": "rosy-finch",
+      "name": "ROSY FINCH",
+      "origin": "Spain",
+      "genre": "Punk Rock / Stoner / Sludge",
+      "bio": "Spanish band Rosy Finch use every means at their disposal to create an atmosphere of unsettling shadows and ethereal darkness, distilling an intense blend of sludge and stoner riffs with the alternative energy of the 90s, pushed to the extreme by overdriven guitars and passionate, almost supernatural vocals. Born somewhere between the crushing weight of sludge, the violence of punk and the melancholy of grunge, Rosy Finch have spent over a decade shaping a sound that is both overwhelming and deeply emotional. With an ever-evolving discography and a powerful stage presence, the trio have established themselves as one of the most distinctive names in the European heavy underground scene. The band has performed at renowned festivals, including Desertfest London, Desertfest Belgium, Resurrection Fest and SonicBlast Fest. They are currently recording their next album for Lay Bare Recordings.",
+      "youtube": "MwIb2OlsrcM"
+    },
+    {
+      "id": "rothadas",
+      "name": "ROTHADÁS",
+      "origin": "Hungary (Portuguese Debut)",
+      "genre": "Death / Doom Metal",
+      "bio": "Formed in 2019 by Tibor Hanyi (Cryptworm, Coffinborn, Tyrant Goatgaldrakona) and Lambert Lédeczy (Coffinborn, Tyrant Goatgaldrakona, Mörbid Carnage, Ahriman, Fagyhamu, Militia, Gravecrusher), Rothadás have become one of the most devastating death-doom bands in the Hungarian underground scene. All their lyrics are written in Hungarian, and the band's name means “Putrefaction”. The band gained recognition after signing with Me Saco Un Ojo and Pulverised Records shortly after their formation in 2019. Following a demo released that same year and their debut album, “Kopár hant... az alvilág felé”, released in 2021, Rothadás returned with their highly anticipated second album, “Töviskert... a kísértés örök érzete... lidércharang”, released on 21 March 2025. From the very first moments, tentacles of decadent and morbid death metal drag us into the abyssal atmospheres the band so vividly evokes from the depths. Sepulchral guitars and reverberating drums twist into a monstrous mass of putrid evil, while macabre vocals seep through and echo across the crushing sonic landscape. Everything is in constant motion, continuously transforming towards increasingly darker territories; with every passing moment, we are hurled into new dimensions of horror. From explosive cacophonies of putrid splendour to ancestral doom that fills the air with anguish, every second serves a purpose in building a landscape of terror and graveyard mystery. A magnificent successor to their debut album. Until 2025, Rothadás existed exclusively as a studio project. That year, with the help of guest musicians, they became a live band. Their first-ever performance took place at Kill-Town Death Fest in 2026.",
+      "youtube": "TAhzs9ebzqE"
+    },
+    {
+      "id": "redemptus",
+      "name": "REDEMPTUS",
+      "origin": "Portugal",
+      "genre": "Sludge / Doom Metal",
+      "bio": "Formed in 2014, Redemptus have been blurring the boundaries between metal, hardcore, punk and progressive music. True to their emotions and never hiding what they feel, this Portuguese trio channels raw and uncontrolled emotions through their heavy music. Over the years, they have toured extensively across Europe, from Portugal to Russia. They have performed at renowned festivals and venues such as Amplifest, SWR Barroselas and Vagos Metal Fest, among others, and shared the stage with established acts including Neurosis, Napalm Death, Entombed A.D., Glassjaw and Torche. Redemptus already have three full-length albums and a split release with Brazilian band Basalt in their discography. They will be bringing the follow-up to the acclaimed Blackhearted, and we are incredibly proud to welcome the band to Bajonca Rock Fest! Get ready to be crushed by the extreme and unclassifiable music of Redemptus and embark on a journey into your darkest side, confronting your own demons and sorrows.",
+      "youtube": "2m9J-1Igm9Q"
+    },
+    {
+      "id": "vigljos",
+      "name": "VÍGLJÓS",
+      "origin": "Switzerland (Portuguese Debut)",
+      "genre": "Old School Black Metal",
+      "bio": "Vígljós (an Old Norse term meaning “the light that is only just bright enough to kill a man”) was formed in Basel in 2022. As of the summer of 2025, the band consists of four members from Germany and Switzerland, exploring guitar, drums, mellotron and vocals. They released their second studio album, “Tome II: ignis sacer”, recorded at Hutch Sounds in Oberwil, in the canton of Basel-Landschaft, with Marc Obrist (Zeal & Ardor). Vígljós draw much of their inspiration from pioneering Norwegian bands of the Second Wave of Black Metal, such as Darkthrone and Immortal, among others. With these dark Black Metal influences on the horizon, Vígljós blend the sound of 90s Black Metal with synthesiser elements, tremolo picking, riffs and light rock'n'roll rhythms, all wrapped in atmospheric textures created by the mellotron. Audiences attending their concerts should prepare for an auditory, visual and olfactory experience they certainly won't forget anytime soon. Their latest album, “Tome II: ignis sacer”, is largely inspired by the phenomenon of ergotism, a form of poisoning, voluntary or involuntary, caused by ingesting the Claviceps fungus, which grows on wheat. Interestingly, this same fungus was also used to synthesise LSD in the 1960s. However, the relationship between humanity and Claviceps goes back much further, dating back to the Middle Ages and possibly even earlier. It is believed that several visionary artists from the early days of psychedelic art, such as Bosch, among others, deliberately intoxicated themselves with these fungi. Furthermore, several historical periods of social unrest, witch-hunting outbreaks and societal collapse may be linked to times when climatic conditions favoured the growth of Claviceps on wheat, then one of the main food sources. Essentially, people were completely hallucinating while their bodies rotted from poisoning. In the Middle Ages, this phenomenon was known as “Saint Anthony's Fire” or ignis sacer. With this latest album, Vígljós aim to pay tribute to the impact that Claviceps (and later LSD) and drugs in general have had — and continue to have — on art, music, society, our perception of ourselves and medicine, without forgetting the terror and degradation they have brought upon humanity.",
+      "youtube": "OdJ4ShOIJdw"
+    },
+    {
+      "id": "terminal-violence",
+      "name": "TERMINAL VIOLENCE",
+      "origin": "Spain (Portuguese Debut)",
+      "genre": "Old School Thrash Metal",
+      "bio": "TERMINAL VIOLENCE were formed in early 2022, when Edgar (The Eyes, Hyde Abbey) decided to start an 80s- and 90s-inspired Thrash Metal band. He quickly invited Pal (Bellako) to join the project on guitar. It was Pal who suggested bringing in Tolo and Hèctor (Nuckin' Futs) to take on vocals and drums, respectively. Finally, Miquel (Seek 'Em All) joined the lineup on bass, completing what would become a full-throttle musical destruction machine. Shortly afterwards, they recorded their debut EP, Warhole, featuring five tracks, produced at La Atlántida Estudio and released in early 2023. The band draws inspiration from both the San Francisco Bay Area sound and more recent strains of Thrash Metal, citing influences such as Exodus, Testament, Slayer, Anthrax, Metallica, Municipal Waste, Havok, Warbringer, Megadeth, Sodom, Annihilator, Nuclear Assault, Sacred Reich, Toxic Holocaust and Gama Bomb, among many others. In November 2024, they released Moshocalypse, their first full-length album, also produced at La Atlántida Estudio. This record further consolidates Terminal Violence's own identity within the world of Thrash Metal, combining frenetic passages with heavier, crushing moments. During the Moshocalypse tour, Terminal Violence visited several major Spanish cities, performed as opening act for Angelus Apatrida and the Cavalera brothers, and made their debut on the main stage at Rockfest BCN 2024. In January 2025, Edgar, Pal and Miquel joined the roster of artists associated with ESP (guitars and basses) and EMG (pickups), becoming official endorsers of both brands. In March 2026, they released the single “Sacrifice All” and, in the summer of the same year, issued it on 7-inch vinyl as part of a split release with fellow Barcelona thrashers Radity, who contributed the track “Bringers of Madness”. Their collaboration with Radity did not end there, as it was further strengthened through a joint tour across several Spanish cities. According to the specialist music press, Terminal Violence are destined to become one of the leading bands in the Spanish Thrash Metal scene, standing alongside names such as Angelus Apatrida and Crisix.",
+      "youtube": "2DGrnw0884Co"
+    },
+    {
+      "id": "fear-or-love",
+      "name": "FEAR OR LOVE",
+      "origin": "Portugal",
+      "genre": "Alternative Rock / Punk",
+      "bio": "Bringing a fresh and electrifying energy to the alternative rock scene, Fear Or Love blend desert rock, stoner, grunge and punk into a raw, intense and high-energy sound. Already attracting the attention of legendary radio station KEXP, they are heading to Bajonca ready to show what they're made of.",
+      "youtube": "oI1vD6ELBiE"
+    }
   ]
 }
