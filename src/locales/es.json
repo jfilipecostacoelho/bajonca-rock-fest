@@ -22,7 +22,7 @@
   "feature-3": "Puestos de Merchandising y Mercado de Arte",
   "feature-4": "¡Playas fluviales, cascadas, senderos, termas, piscinas naturales y mucho más!",
   "headliner": "***",
-  "subheadliner-1": "***",
+  "subheadliner-1": "CRYPTWORM",
   "subheadliner-2": "ROSY FINCH",
   "band-1": "ROTHADÁS",
   "band-2": "REDEMPTUS",
@@ -91,7 +91,17 @@
     "more-details": "Más información",
     "back": "Volver",
     "bands-list": [
-    {
+      {
+        "id": "cryptworm",
+        "name": "CRYPTWORM",
+        "origin": "Reino Unido (Debut en Portugal)",
+        "genre": "Death Metal",
+        "bio": "Formados en 2014 por Tibor Hanyi y Joe Knight, Cryptworm se han convertido en una de las bandas más prolíficas del underground británico de Death Metal durante la última década. Tras varios EPs, demos y splits, finalmente publicaron su esperado álbum debut en 2022, que también fue el último lanzamiento con la formación original. Tras el éxito del álbum debut y con una nueva formación que incorporó a Joss Farrington (Cryptic Shift & Seprevation) al bajo y a Jay Wintle (Seprevation) a la batería, Cryptworm regresaron con su sucesor, «Oozing Radioactive Vomition», otra repugnante demostración de auténtico Death Metal, cargada de abominación y podredumbre. Después de dos años dedicados a festivales y giras de promoción de su segundo álbum, Cryptworm vuelven con su tercer disco, publicado por Me Saco Un Ojo Records y Extremely Rotten Productions a principios de 2026. Este nuevo ataque inyecta aún más furia y repulsión en el sonido ya aplastante que la banda ha ido construyendo cuidadosamente, llevando todo aún más lejos, hasta las profundidades fangosas y abisales del underground, para deleite de todos los verdaderos maníacos dispuestos a darse un festín de podredumbre en estado puro."
+        ,
+        "youtube": "QmpVCiMsguE"
+      }
+      ,
+      {
       "id": "rosy-finch",
       "name": "ROSY FINCH",
       "origin": "España",
